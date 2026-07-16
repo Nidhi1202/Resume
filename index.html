@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Nidhi Shrivastav - Resume</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #0a0e1a;
+    color: #d7dce5;
+    font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    padding: 50px 60px;
+    max-width: 900px;
+    margin: 0 auto;
+    line-height: 1.5;
+  }
+  h1 {
+    text-align: center;
+    color: #ffffff;
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+  }
+  .contact {
+    text-align: center;
+    font-size: 14px;
+    color: #c7cdd8;
+    margin-bottom: 30px;
+  }
+  .contact a {
+    color: #5aa9ff;
+    text-decoration: none;
+  }
+  .sep { color: #445; margin: 0 8px; }
+
+  .section-title {
+    color: #5aa9ff;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-top: 28px;
+    margin-bottom: 6px;
+    border-bottom: 1px solid #22283a;
+    padding-bottom: 8px;
+  }
+  .summary {
+    font-size: 14.5px;
+    color: #c7cdd8;
+    margin-bottom: 4px;
+  }
+
+  .entry {
+    margin-top: 14px;
+  }
+  .entry-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+  }
+  .entry-title {
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 16px;
+  }
+  .entry-date {
+    color: #8b93a7;
+    font-size: 13.5px;
+    white-space: nowrap;
+  }
+  .entry-sub {
+    color: #a9b1c3;
+    font-size: 14px;
+    margin-top: 2px;
+  }
+  .entry-tags {
+    color: #7d8aa3;
+    font-size: 13px;
+  }
+  .coursework {
+    color: #7d8aa3;
+    font-size: 13px;
+    margin-top: 4px;
+  }
+  ul.bullets {
+    margin-top: 8px;
+    padding-left: 0;
+    list-style: none;
+  }
+  ul.bullets li {
+    position: relative;
+    padding-left: 16px;
+    font-size: 14.5px;
+    color: #c7cdd8;
+    margin-bottom: 8px;
+  }
+  ul.bullets li::before {
+    content: "›";
+    position: absolute;
+    left: 0;
+    color: #5aa9ff;
+    font-weight: 700;
+  }
+
+  .pub-row, .ach-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-size: 14.5px;
+  }
+  .pub-name {
+    color: #d7dce5;
+  }
+  .pub-venue {
+    color: #8b93a7;
+    white-space: nowrap;
+  }
+  .ach-row {
+    padding-left: 16px;
+    position: relative;
+  }
+  .ach-row::before {
+    content: "›";
+    position: absolute;
+    left: 0;
+    color: #5aa9ff;
+    font-weight: 700;
+  }
+  .ach-name {
+    color: #ffffff;
+    font-weight: 700;
+  }
+  .ach-org {
+    color: #c7cdd8;
+    font-weight: 400;
+  }
+
+  .skills-grid {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    row-gap: 10px;
+    font-size: 14.5px;
+    margin-top: 6px;
+  }
+  .skills-label {
+    color: #ffffff;
+    font-weight: 700;
+  }
+  .skills-value {
+    color: #c7cdd8;
+  }
+</style>
+</head>
+<body>
+
+  <h1>Nidhi Shrivastav</h1>
+  <div class="contact">
+    <a href="mailto:hinidhi12@gmail.com">hinidhi12@gmail.com</a><span class="sep">|</span>
+    (872) 664-1841<span class="sep">|</span>
+    <a href="https://linkedin.com/in/nidhishrivastav">linkedin.com/in/nidhishrivastav</a><span class="sep">|</span>
+    <a href="https://github.com/Nidhi1202">github.com/Nidhi1202</a><span class="sep">|</span>
+    Chicago, IL
+  </div>
+
+  <div class="section-title">Summary</div>
+  <p class="summary">MS Computer Science graduate (Illinois Tech, May 2026) specializing in LLM inference optimization — diagnosed a RoPE positional encoding mismatch as the root cause of a KV-cache inference failure in MLA conversion. Built a full-stack RAG system with live KV-cache and throughput observability, validated end-to-end from PDF upload through Groq inference. Seeking GenAI / LLM Engineering roles at AI-native companies where LLM internals depth matters.</p>
+
+  <div class="section-title">Education</div>
+
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-title">Master of Computer Science</div>
+      <div class="entry-date">Aug 2024 – May 2026</div>
+    </div>
+    <div class="entry-sub">Illinois Institute of Technology, Chicago, IL · GPA: 3.70</div>
+    <div class="coursework">Coursework: Efficient Machine Learning Systems · Data Preparation & Analysis · Big Data Systems</div>
+  </div>
+
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-title">Bachelor of Engineering, Computer Engineering</div>
+      <div class="entry-date">Aug 2020 – May 2024</div>
+    </div>
+    <div class="entry-sub">University of Mumbai, Mumbai, India · GPA: 3.72</div>
+    <div class="coursework">Coursework: Machine Learning · Applied Data Science · Data Mining and Warehousing · Database Systems</div>
+  </div>
+
+  <div class="section-title">Work Experience</div>
+
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-title">AI/ML Research Intern</div>
+      <div class="entry-date">Jul 2025 – Nov 2025</div>
+    </div>
+    <div class="entry-sub">Persistent Systems Ltd · Santa Clara, CA (Remote)</div>
+    <ul class="bullets">
+      <li>Diagnosed a RoPE format mismatch as the root cause of KV-cache inference failure in TransMLA's MHA→MLA conversion on SmolLM; traced the bug through attention head decomposition to confirm the positional encoding conflict</li>
+      <li>Extended the TransMLA pipeline to Qwen3-4B: performed model conversion, validated output consistency against the base model, and profiled KV-cache memory footprint across context lengths</li>
+      <li>Applied LoRA/QLoRA under GPU memory constraints (CUDA OOM mitigation); benchmarked vLLM deployment feasibility and documented MLA attention layer compatibility limitations</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-title">Student Success Coach</div>
+      <div class="entry-date">Aug 2024 – May 2025</div>
+    </div>
+    <div class="entry-sub">Illinois Institute of Technology, Chicago, IL</div>
+    <ul class="bullets">
+      <li>Mentored 20+ first-year students through 200+ structured 1:1 sessions using data-driven progress tracking and targeted intervention strategies</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-title">Data Scientist Intern</div>
+      <div class="entry-date">Feb 2023 – May 2023</div>
+    </div>
+    <div class="entry-sub">Devtown, Mumbai, India</div>
+    <ul class="bullets">
+      <li>Built and evaluated Decision Tree and Random Forest models on Walmart and Zomato datasets, achieving 85%+ classification accuracy in an Agile project environment</li>
+      <li>Designed end-to-end ETL pipelines (Python + SQL) and built interactive dashboards that reduced manual reporting effort by ~30%</li>
+    </ul>
+  </div>
+
+  <div class="section-title">Projects</div>
+
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-title">RAG Inference Explorer</div>
+      <div class="entry-date">2026</div>
+    </div>
+    <div class="entry-tags">Python · Gradio · ChromaDB · Groq API · sentence-transformers · pytest</div>
+    <ul class="bullets">
+      <li>Built full-stack RAG pipeline: PDF extraction (PyMuPDF) → chunked embeddings (BAAI/bge-small-en-v1.5, 512-char/64-overlap) → ChromaDB cosine-space vector store → Groq-hosted Llama 3.1 8B/70B and Mixtral 8x7B inference</li>
+      <li>Computes live KV-cache memory per query using validated formula 2×L×H×D×T×2 / 1024² (161.1 MB at 1,289 tokens for Llama 3.1 8B); surfaces TTFT, throughput (tok/sec), and context utilization in a real-time inference panel</li>
+      <li>32 unit and integration tests (pytest); manually validated end-to-end: PDF upload → chunking → vector retrieval → Groq inference → live metrics panel</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-title">Chicago Crime Analysis</div>
+      <div class="entry-date">Dec 2024 – Apr 2025</div>
+    </div>
+    <div class="entry-tags">R · XGBoost · Random Forest · ggplot2</div>
+    <ul class="bullets">
+      <li>End-to-end predictive analytics on 125K+ crime records; identified spatial and temporal risk patterns; 60%+ test accuracy using Random Forest with feature engineering; delivered interactive ggplot2 visualizations</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-title">GrainNexus</div>
+      <div class="entry-date">Aug 2023 – May 2024</div>
+    </div>
+    <div class="entry-tags">Django · MongoDB · REST API · Scikit-learn · Pandas</div>
+    <ul class="bullets">
+      <li>Architected an AI-powered agricultural marketplace connecting farmers to buyers; trained ML models on 30K+ records, improving crop price prediction accuracy by 30%; led cross-functional 5-member Agile team</li>
+    </ul>
+  </div>
+
+  <div class="section-title">Skills</div>
+  <div class="skills-grid">
+    <div class="skills-label">Languages</div>
+    <div class="skills-value">Python · R · SQL · Java</div>
+
+    <div class="skills-label">AI / ML</div>
+    <div class="skills-value">LLMs · RAG Systems · KV-Cache Optimization · RoPE · MLA · LangChain · PyTorch · LoRA · QLoRA · vLLM · NLP · Prompt Engineering · Model Evaluation</div>
+
+    <div class="skills-label">Frameworks</div>
+    <div class="skills-value">Gradio · ChromaDB · sentence-transformers · Groq API · Scikit-learn · Pandas · NumPy</div>
+
+    <div class="skills-label">Cloud & Infra</div>
+    <div class="skills-value">GCP · AWS · Azure · Docker · Hadoop</div>
+
+    <div class="skills-label">Databases</div>
+    <div class="skills-value">MySQL · MongoDB · NoSQL · ChromaDB</div>
+
+    <div class="skills-label">Visualization</div>
+    <div class="skills-value">Tableau · Power BI · Matplotlib · Seaborn</div>
+  </div>
+
+  <div class="section-title">Publications & Research</div>
+  <div class="pub-row">
+    <div class="pub-name">GrainNexus: Revolutionizing Market Access</div>
+    <div class="pub-venue">Scopus-indexed Springer · 2025</div>
+  </div>
+  <div class="pub-row">
+    <div class="pub-name">Website for NGOs: Beyond Kind</div>
+    <div class="pub-venue">Scopus-indexed Springer · 2024</div>
+  </div>
+  <div class="pub-row">
+    <div class="pub-name">Application for Mental Wellbeing: Metanoia</div>
+    <div class="pub-venue">Scopus-indexed Springer · 2023</div>
+  </div>
+
+  <div class="section-title">Achievements</div>
+  <div class="ach-row">
+    <span class="ach-name">Clinton E. Stryker Distinguished Service Award</span>&nbsp;<span class="ach-org">· Illinois Institute of Technology</span>
+  </div>
+  <div class="ach-row">
+    <span class="ach-name">Selected Delegate, Grace Hopper Celebration 2025</span>&nbsp;<span class="ach-org">· Illinois Tech College of Computing</span>
+  </div>
+
+</body>
+</html>
